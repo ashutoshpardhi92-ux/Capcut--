@@ -3,48 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Subscribe to Unlock CapCut</title>
+  <title>CapCut Special Download</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      background: #111;
-      color: white;
+      background: #f5f5f5;
       padding: 50px;
     }
     .btn {
       display: inline-block;
-      margin: 15px;
       padding: 15px 25px;
       font-size: 18px;
-      border-radius: 8px;
-      text-decoration: none;
       color: white;
       background: #ff0000;
-      transition: 0.3s;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
     }
-    .btn:hover { opacity: 0.8; }
-    #downloadBtn { display: none; background: #28a745; }
+    .btn:hover {
+      background: #cc0000;
+    }
+    #download {
+      margin-top: 30px;
+      display: none;
+    }
   </style>
 </head>
 <body>
-  <h2>🚀 Subscribe to Unlock CapCut 🚀</h2>
-  <p>First subscribe to my YouTube channel, then you can download my special CapCut app.</p>
-
-  <a href="https://www.youtube.com/@a_p__c_r_e_a_t_i_o_n?sub_confirmation=1"
-     class="btn"
-     onclick="showDownload()">👉 Subscribe</a>
-
-  <br>
-
-  <a id="downloadBtn"
-     href="https://www.mediafire.com/file/6iu3lvoa1smyi69/CapCut.apk/file"
-     class="btn">📥 Download CapCut</a>
+  <h1>Download CapCut Special Edition</h1>
+  <p>👉 First, subscribe to my YouTube channel to unlock the link.</p>
+  
+  <button class="btn" onclick="unlockLink()">Subscribe & Unlock</button>
+  
+  <div id="download">
+    <h2>✅ Thanks for subscribing!</h2>
+    <a class="btn" href="https://www.mediafire.com/file/6iu3lvoa1smyi69/CapCut.apk/file" target="_blank">Download CapCut</a>
+  </div>
 
   <script>
-    function showDownload() {
-      document.getElementById("downloadBtn").style.display = "inline-block";
-      alert("✅ After subscribing, now you can download CapCut!");
+    function unlockLink() {
+      window.open("https://www.youtube.com/@a_p__c_r_e_a_t_i_o_n?sub_confirmation=1", "_blank");
+      document.getElementById("download").style.display = "block";
     }
   </script>
 </body>
